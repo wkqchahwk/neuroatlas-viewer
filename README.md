@@ -2,6 +2,8 @@
 
 NeuroAtlas는 사람의 신경해부학을 브라우저에서 살펴보는 한국어 프로젝트입니다. 첫 공개판은 EXC001 사후 표본에서 각성계와 관련된 구조 16개를 보여줍니다. 이름을 검색해 원하는 구조를 표시하고, 시야를 돌리거나 확대해 주변 구조와의 위치 관계를 확인할 수 있습니다.
 
+**데모:** [wkqchahwk.github.io/neuroatlas-viewer](https://wkqchahwk.github.io/neuroatlas-viewer/) — 설치 없이 브라우저에서 바로 엽니다.
+
 [English](README.en.md) · [데이터와 한계](docs/data.md) · [기여하기](CONTRIBUTING.md)
 
 ![NeuroAtlas 화면. 선택한 구조는 주황색, 나머지 관심 영역의 합집합은 회색으로 표시됩니다.](docs/images/demo.png)

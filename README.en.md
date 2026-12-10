@@ -2,6 +2,8 @@
 
 NeuroAtlas is a Korean-language neuroanatomy viewer. The first release displays 16 arousal-related regions from the postmortem EXC001 specimen. Search by name, select one or more regions, and rotate or zoom to inspect their relative positions.
 
+**Demo:** [wkqchahwk.github.io/neuroatlas-viewer](https://wkqchahwk.github.io/neuroatlas-viewer/) — no installation required.
+
 [한국어](README.md) · [Data and limitations](docs/data.md) · [Contributing](CONTRIBUTING.md)
 
 ![NeuroAtlas showing a selected region in amber and the union of the source regions in gray](docs/images/demo.png)
