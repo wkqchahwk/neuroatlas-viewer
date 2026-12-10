@@ -10,9 +10,13 @@ NeuroAtlas는 사람의 신경해부학을 브라우저에서 살펴보는 한�
 
 ## 화면
 
-| 구조 이름으로 좁히기 | 선택한 구조만 보기 |
+| 여러 구조를 함께 선택 | 구조 이름으로 좁히기 |
 | --- | --- |
-| ![검색창에 청반을 입력해 좌우 청반핵만 남긴 화면](docs/assets/viewer-search.jpg) | ![선택한 네 구조만 남기고 주변 참고 배경을 끈 화면](docs/assets/viewer-isolate.jpg) |
+| ![네 구조를 함께 선택해 색으로 구분한 화면](docs/assets/viewer-selection.jpg) | ![검색창에 청반을 입력해 좌우 청반핵만 남긴 화면](docs/assets/viewer-search.jpg) |
+
+| 선택한 구조만 보기 |
+| --- |
+| ![선택한 네 구조만 남기고 주변 참고 배경을 끈 화면](docs/assets/viewer-isolate.jpg) |
 
 ![네 구조를 선택한 전체 화면. 왼쪽 목록의 선택 상태, 오른쪽 3D 강조, 하단의 선택 구조 이름과 출처·해석 범위 패널이 함께 보입니다.](docs/assets/viewer-detail.jpg)
 
