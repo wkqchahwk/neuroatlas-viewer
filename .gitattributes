@@ -1,0 +1,4 @@
+* text=auto eol=lf
+web/atlases/aan-exc001/** -text -whitespace linguist-generated=true
+*.png binary
+*.jpg binary

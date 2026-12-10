@@ -1,0 +1,13 @@
+{
+  "name": "neuroatlas",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A Korean-language 3D viewer for the EXC001 arousal-network atlas",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "atlases": [
+    {
+      "id": "aan-exc001",
+      "label": "각성계 핵 · 단일 표본 dAAN",
+      "description": "공식 공개 EXC001 표본의 16개 ROI. 외등쪽피개핵·다리뇌피개핵·청반핵 등을 구분합니다. 집단 MNI 아틀라스와 다른 자료이며 작은 원본 라벨의 한계를 표시합니다.",
+      "frame": "EXC001 원본 영상 공간 · 다른 표본과 별도 표시",
+      "license": "CC0 1.0",
+      "sourceUrl": "https://openneuro.org/datasets/ds004640/versions/1.0.4",
+      "catalog": "atlases/aan-exc001/catalog.json"
+    }
+  ]
+}

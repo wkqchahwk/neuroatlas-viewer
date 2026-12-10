@@ -1,0 +1,1051 @@
+{
+  "atlas": "aan-exc001",
+  "name_ko": "사후 표본 EXC001 각성 회로 관심영역",
+  "version": "ds004640-v1.0.4-EXC001-public1",
+  "license": "CC0-1.0",
+  "distribution": "public",
+  "atlas_license_verified_for_distribution": true,
+  "coordinate_space": "EXC001-native-mm",
+  "native_resolution": [
+    0.5619999766349792,
+    0.609000027179718,
+    0.640999972820282
+  ],
+  "validation": {
+    "shape": [
+      128,
+      128,
+      128
+    ],
+    "affine": [
+      [
+        0.5619999766349792,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0.609000027179718,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0.640999972820282,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "labels_present": 16,
+    "source_masks_are_binary": true
+  },
+  "source_manifest_sha256": "dc67889c271f449fe9accf210d2edddd6a826c95f9f98b80ab061dc2c2fa079a",
+  "source_nii_sha256": "dc67889c271f449fe9accf210d2edddd6a826c95f9f98b80ab061dc2c2fa079a",
+  "source_identity_kind": "sha256 of source-manifest.json of16independently hashed ROI files",
+  "context_mesh": "context.json",
+  "context_note": "원저자가 공개한 단일 표본 EXC001의16개 ROI입니다. 옅은 배경은 수록 ROI의 합집합이며 뇌간 전체의 외형이 아닙니다. 다른 아틀라스와 정밀 정합되지 않았습니다.",
+  "regions": [
+    {
+      "id": 1,
+      "name": "Left-midbrain reticular formation",
+      "original_name": "mRt_L",
+      "side": "Left",
+      "mesh": "meshes/1.json",
+      "mesh_faces": 2142,
+      "color": [
+        102,
+        131,
+        204
+      ],
+      "voxels": 898,
+      "volume_mm3": 197.009858,
+      "center_voxels": [
+        72.64699,
+        38.28174,
+        56.87194
+      ],
+      "center_mm": [
+        40.82761,
+        23.31358,
+        36.45491
+      ],
+      "center_native_mm": [
+        40.82761,
+        23.31358,
+        36.45491
+      ],
+      "bbox_native_mm": [
+        [
+          37.373,
+          18.5745,
+          28.5245
+        ],
+        [
+          44.117,
+          27.7095,
+          41.9855
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "337227c847841a61dc231da75395b170539ad19c8a0e70f9a32bfaed6021feb9",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/mRt_L.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "왼쪽 중뇌 망상체",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Right-midbrain reticular formation",
+      "original_name": "mRt_R",
+      "side": "Right",
+      "mesh": "meshes/2.json",
+      "mesh_faces": 2188,
+      "color": [
+        161,
+        204,
+        102
+      ],
+      "voxels": 919,
+      "volume_mm3": 201.616992,
+      "center_voxels": [
+        53.43526,
+        38.11643,
+        57.22089
+      ],
+      "center_mm": [
+        30.03061,
+        23.21291,
+        36.67859
+      ],
+      "center_native_mm": [
+        30.03061,
+        23.21291,
+        36.67859
+      ],
+      "bbox_native_mm": [
+        [
+          26.133,
+          17.9655,
+          28.5245
+        ],
+        [
+          33.439,
+          27.7095,
+          41.9855
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "f8eb891106d6d59bcbe339a88c1163e1775dd16d7dc0444f162dabe8644bf5f5",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/mRt_R.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "오른쪽 중뇌 망상체",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "ventral tegmental area",
+      "original_name": "VTA",
+      "side": "Template",
+      "mesh": "meshes/3.json",
+      "mesh_faces": 6104,
+      "color": [
+        204,
+        102,
+        191
+      ],
+      "voxels": 1349,
+      "volume_mm3": 295.953561,
+      "center_voxels": [
+        63.04374,
+        55.56042,
+        57.22461
+      ],
+      "center_mm": [
+        35.43058,
+        33.83629,
+        36.68097
+      ],
+      "center_native_mm": [
+        35.43058,
+        33.83629,
+        36.68097
+      ],
+      "bbox_native_mm": [
+        [
+          26.695,
+          27.1005,
+          28.5245
+        ],
+        [
+          44.117,
+          39.2805,
+          43.2675
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "86d211abf418e6570cb6051334101e2750cc68109ea8ccbe104ab10eda127917",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/VTA.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 19,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "배쪽피개영역",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "원저자가 좌우를 나누지 않은 파일입니다. 해부학적으로 정중 구조만을 뜻하지 않습니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "periaqueductal gray",
+      "original_name": "PAG",
+      "side": "Template",
+      "mesh": "meshes/4.json",
+      "mesh_faces": 3144,
+      "color": [
+        102,
+        204,
+        186
+      ],
+      "voxels": 1794,
+      "volume_mm3": 393.580941,
+      "center_voxels": [
+        63.07637,
+        36.26923,
+        59.79208
+      ],
+      "center_mm": [
+        35.44892,
+        22.08796,
+        38.32672
+      ],
+      "center_native_mm": [
+        35.44892,
+        22.08796,
+        38.32672
+      ],
+      "bbox_native_mm": [
+        [
+          31.191,
+          14.9205,
+          30.4475
+        ],
+        [
+          40.183,
+          31.3635,
+          43.2675
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "ea3d6db33c4db2a8270b21ce66d9fc84c8f7fadd111751cdc99a787135a223b3",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/PAG.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "수도관주위회색질",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "원저자가 좌우를 나누지 않은 파일입니다. 해부학적으로 정중 구조만을 뜻하지 않습니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Left-pedunculopontine tegmental nucleus",
+      "original_name": "PTg_L",
+      "side": "Left",
+      "mesh": "meshes/5.json",
+      "mesh_faces": 1194,
+      "color": [
+        204,
+        157,
+        102
+      ],
+      "voxels": 220,
+      "volume_mm3": 48.265221,
+      "center_voxels": [
+        73.41364,
+        40.85455,
+        47.73636
+      ],
+      "center_mm": [
+        41.25846,
+        24.88042,
+        30.59901
+      ],
+      "center_native_mm": [
+        41.25846,
+        24.88042,
+        30.59901
+      ],
+      "bbox_native_mm": [
+        [
+          37.935,
+          19.7925,
+          27.2425
+        ],
+        [
+          44.117,
+          28.9275,
+          33.6525
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "c54d90b94f3c06da46dc1701a540e7dae997cc15bd1f3e4242e3e5bc7050f807",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/PTg_L.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 4,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "왼쪽 다리뇌덮개핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Right-pedunculopontine tegmental nucleus",
+      "original_name": "PTg_R",
+      "side": "Right",
+      "mesh": "meshes/6.json",
+      "mesh_faces": 1098,
+      "color": [
+        127,
+        102,
+        204
+      ],
+      "voxels": 215,
+      "volume_mm3": 47.168284,
+      "center_voxels": [
+        52.0093,
+        39.96744,
+        47.72093
+      ],
+      "center_mm": [
+        29.22923,
+        24.34017,
+        30.58911
+      ],
+      "center_native_mm": [
+        29.22923,
+        24.34017,
+        30.58911
+      ],
+      "bbox_native_mm": [
+        [
+          26.133,
+          19.7925,
+          27.2425
+        ],
+        [
+          32.315,
+          27.7095,
+          33.6525
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "01f64a86c64b69383fcb78781251afc5e939d3e0109789d38967f93e67b38165",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/PTg_R.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "오른쪽 다리뇌덮개핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "dorsal raphe nucleus",
+      "original_name": "DR",
+      "side": "Template",
+      "mesh": "meshes/7.json",
+      "mesh_faces": 1858,
+      "color": [
+        106,
+        204,
+        102
+      ],
+      "voxels": 632,
+      "volume_mm3": 138.652817,
+      "center_voxels": [
+        62.84494,
+        34.21835,
+        49.86392
+      ],
+      "center_mm": [
+        35.31885,
+        20.83898,
+        31.96277
+      ],
+      "center_native_mm": [
+        35.31885,
+        20.83898,
+        31.96277
+      ],
+      "bbox_native_mm": [
+        [
+          31.191,
+          17.3565,
+          20.8325
+        ],
+        [
+          39.621,
+          26.4915,
+          36.2165
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "68337f99b1ae729f40239da328f20a17daa5fb000ded8324f60245928f22bf35",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/DR.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "등쪽솔기핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "원저자가 좌우를 나누지 않은 파일입니다. 해부학적으로 정중 구조만을 뜻하지 않습니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Left-pontis oralis nucleus",
+      "original_name": "PnO_L",
+      "side": "Left",
+      "mesh": "meshes/8.json",
+      "mesh_faces": 800,
+      "color": [
+        204,
+        102,
+        136
+      ],
+      "voxels": 276,
+      "volume_mm3": 60.550914,
+      "center_voxels": [
+        58.44203,
+        38.19928,
+        37.73913
+      ],
+      "center_mm": [
+        32.84442,
+        23.26336,
+        24.19078
+      ],
+      "center_native_mm": [
+        32.84442,
+        23.26336,
+        24.19078
+      ],
+      "bbox_native_mm": [
+        [
+          30.629,
+          21.0105,
+          20.8325
+        ],
+        [
+          34.563,
+          25.8825,
+          28.5245
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "e0221633a6848b9c8e587c7af0f9763492ec8915bd8b8575fe89a5ebe49f79fe",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/PnO_L.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "왼쪽 입쪽 교뇌망상핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Right-pontis oralis nucleus",
+      "original_name": "PnO_R",
+      "side": "Right",
+      "mesh": "meshes/9.json",
+      "mesh_faces": 912,
+      "color": [
+        102,
+        165,
+        204
+      ],
+      "voxels": 296,
+      "volume_mm3": 64.938661,
+      "center_voxels": [
+        66.74324,
+        37.94595,
+        37.66892
+      ],
+      "center_mm": [
+        37.5097,
+        23.10908,
+        24.14578
+      ],
+      "center_native_mm": [
+        37.5097,
+        23.10908,
+        24.14578
+      ],
+      "bbox_native_mm": [
+        [
+          35.687,
+          20.4015,
+          20.8325
+        ],
+        [
+          39.621,
+          25.8825,
+          28.5245
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "a5a3112a3bde466fab36a650b6841a2312eaa4f8197fc8fdd53e793580b68873",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/PnO_R.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "오른쪽 입쪽 교뇌망상핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Left-parabrachial complex",
+      "original_name": "PBC_L",
+      "side": "Left",
+      "mesh": "meshes/10.json",
+      "mesh_faces": 1316,
+      "color": [
+        195,
+        204,
+        102
+      ],
+      "voxels": 209,
+      "volume_mm3": 45.85196,
+      "center_voxels": [
+        52.47368,
+        33.41627,
+        36.80383
+      ],
+      "center_mm": [
+        29.49021,
+        20.35051,
+        23.59125
+      ],
+      "center_native_mm": [
+        29.49021,
+        20.35051,
+        23.59125
+      ],
+      "bbox_native_mm": [
+        [
+          26.695,
+          15.5295,
+          20.1915
+        ],
+        [
+          32.877,
+          24.6645,
+          27.2425
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "f73a724171c41e0a155f65818e177244ed6ae4979dbe8962634bb0614abdc10c",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/PBC_L.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 4,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "왼쪽 팔곁핵 복합체",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Right-parabrachial complex",
+      "original_name": "PBC_R",
+      "side": "Right",
+      "mesh": "meshes/11.json",
+      "mesh_faces": 1304,
+      "color": [
+        182,
+        102,
+        204
+      ],
+      "voxels": 196,
+      "volume_mm3": 42.999924,
+      "center_voxels": [
+        72.59184,
+        33.04592,
+        37
+      ],
+      "center_mm": [
+        40.79661,
+        20.12497,
+        23.717
+      ],
+      "center_native_mm": [
+        40.79661,
+        20.12497,
+        23.717
+      ],
+      "bbox_native_mm": [
+        [
+          37.373,
+          15.5295,
+          20.1915
+        ],
+        [
+          43.555,
+          24.6645,
+          27.2425
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "8bfed2180c0ee5c8c611cec3c0edba3a160367c053dae59d0dc48b9767c2c165",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/PBC_R.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 4,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "오른쪽 팔곁핵 복합체",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 12,
+      "name": "median raphe nucleus",
+      "original_name": "MnR",
+      "side": "Template",
+      "mesh": "meshes/12.json",
+      "mesh_faces": 988,
+      "color": [
+        102,
+        204,
+        152
+      ],
+      "voxels": 398,
+      "volume_mm3": 87.316173,
+      "center_voxels": [
+        62.61307,
+        38.9196,
+        37.66834
+      ],
+      "center_mm": [
+        35.18854,
+        23.70204,
+        24.14541
+      ],
+      "center_native_mm": [
+        35.18854,
+        23.70204,
+        24.14541
+      ],
+      "bbox_native_mm": [
+        [
+          33.439,
+          19.7925,
+          20.8325
+        ],
+        [
+          36.811,
+          28.3185,
+          27.2425
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "0214aa438b5abd9f38037bc0dd809b213d6f3bad13b315e272ff466573fb0f1b",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/MnR.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "정중솔기핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "원저자가 좌우를 나누지 않은 파일입니다. 해부학적으로 정중 구조만을 뜻하지 않습니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Left-locus coeruleus",
+      "original_name": "LC_L",
+      "side": "Left",
+      "mesh": "meshes/13.json",
+      "mesh_faces": 224,
+      "color": [
+        204,
+        123,
+        102
+      ],
+      "voxels": 40,
+      "volume_mm3": 8.775495,
+      "center_voxels": [
+        56,
+        31.2,
+        37.5
+      ],
+      "center_mm": [
+        31.472,
+        19.0008,
+        24.0375
+      ],
+      "center_native_mm": [
+        31.472,
+        19.0008,
+        24.0375
+      ],
+      "bbox_native_mm": [
+        [
+          30.067,
+          17.9655,
+          20.8325
+        ],
+        [
+          32.877,
+          19.7925,
+          27.2425
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "9a1a7c0ca393a05dec2af648544e212a51ec40e49965549df89d0a39a91ad636",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/LC_L.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "왼쪽 청반핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Right-locus coeruleus",
+      "original_name": "LC_R",
+      "side": "Right",
+      "mesh": "meshes/14.json",
+      "mesh_faces": 208,
+      "color": [
+        102,
+        110,
+        204
+      ],
+      "voxels": 40,
+      "volume_mm3": 8.775495,
+      "center_voxels": [
+        68.2,
+        31.1,
+        37.5
+      ],
+      "center_mm": [
+        38.3284,
+        18.9399,
+        24.0375
+      ],
+      "center_native_mm": [
+        38.3284,
+        18.9399,
+        24.0375
+      ],
+      "bbox_native_mm": [
+        [
+          36.811,
+          17.9655,
+          20.8325
+        ],
+        [
+          39.621,
+          19.7925,
+          27.2425
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "85726def109f46f352f898fe4bcf73978b67239b2bc4f8d8424594a353bfb405",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/LC_R.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": null,
+      "source_connected_components": 1,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "오른쪽 청반핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Left-laterodorsal tegmental nucleus",
+      "original_name": "LDTg_L",
+      "side": "Left",
+      "mesh": "meshes/15.json",
+      "mesh_faces": 152,
+      "color": [
+        140,
+        204,
+        102
+      ],
+      "voxels": 12,
+      "volume_mm3": 2.632648,
+      "center_voxels": [
+        57.91667,
+        32,
+        39.41667
+      ],
+      "center_mm": [
+        32.54917,
+        19.488,
+        25.26608
+      ],
+      "center_native_mm": [
+        32.54917,
+        19.488,
+        25.26608
+      ],
+      "bbox_native_mm": [
+        [
+          31.753,
+          18.5745,
+          22.7555
+        ],
+        [
+          33.439,
+          20.4015,
+          27.2425
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "d765908cd37bf879472a4a4b565a5b07ebdc2b9f01500f2c64207bc5aed62cd7",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/LDTg_L.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": "원본 표본 ROI의 지지가 12복셀로 작습니다. 원본 해상도와 부분용적 한계를 고려하며, 개인의 정확한 핵 전체 경계로 해석하지 마세요.",
+      "source_connected_components": 10,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "왼쪽 등가쪽덮개핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Right-laterodorsal tegmental nucleus",
+      "original_name": "LDTg_R",
+      "side": "Right",
+      "mesh": "meshes/16.json",
+      "mesh_faces": 124,
+      "color": [
+        204,
+        102,
+        170
+      ],
+      "voxels": 12,
+      "volume_mm3": 2.632648,
+      "center_voxels": [
+        66.41667,
+        31.83333,
+        39.41667
+      ],
+      "center_mm": [
+        37.32617,
+        19.3865,
+        25.26608
+      ],
+      "center_native_mm": [
+        37.32617,
+        19.3865,
+        25.26608
+      ],
+      "bbox_native_mm": [
+        [
+          36.249,
+          18.5745,
+          22.7555
+        ],
+        [
+          38.497,
+          20.4015,
+          27.2425
+        ]
+      ],
+      "coordinate_space": "EXC001-native-mm",
+      "source_atlas": "aan-exc001",
+      "source_nii_sha256": "3ff6fb8c2d8f53ebdcb168e515654cf1355f2609a4afbe59539314c851f1ed0a",
+      "derivative_path": "derivatives/sub-EXC001/aan_rois/LDTg_R.nii",
+      "scientific_status": "Author-published single-specimen binary dAAN ROI with histology-guided source study; not a population MNI atlas, no cell-type distribution or axonal ground truth",
+      "quality_warning": "원본 표본 ROI의 지지가 12복셀로 작습니다. 원본 해상도와 부분용적 한계를 고려하며, 개인의 정확한 핵 전체 경계로 해석하지 마세요.",
+      "source_connected_components": 7,
+      "sampling_resolution_mm": [
+        0.5619999766349792,
+        0.609000027179718,
+        0.640999972820282
+      ],
+      "name_ko": "오른쪽 등가쪽덮개핵",
+      "scientific_status_ko": "원저자가 공개한 단일 사후 표본 EXC001의 이진 관심영역입니다. 집단 MNI 아틀라스나 개별 세포군·축삭 연결의 실측 분포가 아닙니다.",
+      "laterality_note_ko": "좌우 표시는 원저자 파일의 _L/_R 이름을 따릅니다.",
+      "limitations_ko": [
+        "원본 표본의 MRI 해상도와 관심영역 경계를 따릅니다. 다른 사람의 정확한 핵 전체 형태를 뜻하지 않습니다.",
+        "다른 아틀라스와 정밀 정합하지 않았습니다."
+      ]
+    }
+  ],
+  "independent_review": "pending",
+  "provenance": "Edlow et al.2024 official OpenNeuro ds004640 CC0 source masks, sub-EXC001. Manual source ROIs studied with ex vivoMRI and histology; original affine preserved.",
+  "source_url": "https://openneuro.org/datasets/ds004640/versions/1.0.4",
+  "limitations": [
+    "Single specimen, not a population probabilistic atlas.",
+    "No MNI registration or overlay with existing brain atlas.",
+    "No subcoeruleus ROI is present; LDTg does not substitute for SubC.",
+    "ROI boundary/source resolution is not a cell-type distribution or tractography ground truth."
+  ],
+  "limitations_ko": [
+    "단일 표본의 원저자 공개 관심영역이며 집단 확률 아틀라스가 아닙니다.",
+    "원본 표본 좌표를 유지했고 MNI 정합·다른 뇌와의 겹침 표시는 하지 않았습니다.",
+    "청반하영역(SubC)은 수록되지 않았습니다. 등가쪽덮개핵(LDTg)으로 대신하지 않습니다.",
+    "관심영역 경계는 세포형별 분포나 개별 축삭 연결을 직접 관찰한 자료가 아닙니다."
+  ],
+  "mesh_previews_built": 16,
+  "geometry_coordinates": "EXC001-native-mm",
+  "isolated_source": true,
+  "has_label_volume": false
+}

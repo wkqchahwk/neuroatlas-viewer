@@ -1,0 +1,16 @@
+name: Anatomy or source correction
+description: Report a structure label, geometric boundary, or attribution issue.
+body:
+  - type: input
+    id: region
+    attributes:
+      label: Specimen and structure name or ID
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and proposed correction
+      description: Include the source version or DOI and the coordinate frame where relevant.
+    validations:
+      required: true
