@@ -10,9 +10,13 @@ NeuroAtlas is a Korean-language neuroanatomy viewer. The first release displays 
 
 ## Screens
 
-| Narrowing by structure name | Selected structures only |
+| Selecting several structures | Narrowing by structure name |
 | --- | --- |
-| ![Searching for "locus coeruleus", leaving only the left and right locus coeruleus](docs/assets/viewer-search.jpg) | ![Showing only the four selected structures, with the gray reference background switched off](docs/assets/viewer-isolate.jpg) |
+| ![Four structures selected at once and distinguished by colour](docs/assets/viewer-selection.jpg) | ![Searching for "locus coeruleus", leaving only the left and right locus coeruleus](docs/assets/viewer-search.jpg) |
+
+| Selected structures only |
+| --- |
+| ![Showing only the four selected structures, with the gray reference background switched off](docs/assets/viewer-isolate.jpg) |
 
 ![Full screen with four structures selected: selection state in the left list, 3D highlight on the right, and the selected names plus the source panel below.](docs/assets/viewer-detail.jpg)
 
